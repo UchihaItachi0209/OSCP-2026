@@ -1,5 +1,4 @@
-# OSCP PEN-200 — Ghi Chú Tiếng Việt (Có Dấu)
-
+# OSCP PEN-200 
 > **Tài nguyên Notion:**
 > - [OSCP 2026 Resource](https://app.notion.com/p/OSCP-2026-Resource-38ffc7553bcc801f8c3cd93231135ebc)
 > - [Flow 2026 OSCP](https://app.notion.com/p/Flow-2026-OSCP-3aefc7553bcc80b2b828d6b5d6edfd1b)
